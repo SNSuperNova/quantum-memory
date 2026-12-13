@@ -1,0 +1,63 @@
+{
+  "periods_seconds": [
+    3,
+    5,
+    7
+  ],
+  "sampling_seconds": 1,
+  "window_samples": 105,
+  "boundary_probe_s": 105,
+  "accuracy_threshold": 0.95,
+  "levels_per_channel": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    16,
+    32,
+    64
+  ],
+  "fractional_error_bounds": [
+    0.0025,
+    0.005,
+    0.0075,
+    0.01,
+    0.015,
+    0.02
+  ],
+  "uniform_read_noise_bounds_deg": [
+    5,
+    15,
+    25,
+    26,
+    27,
+    28,
+    30,
+    36,
+    45,
+    60
+  ],
+  "models": {
+    "constant": "epsilon",
+    "linear": "epsilon * t / 104"
+  },
+  "epsilon": "independent uniform [-bound, bound] per channel, fixed per trajectory",
+  "seeds": [
+    27181,
+    27182,
+    27183,
+    27184,
+    27185
+  ],
+  "trials_per_seed": 10000,
+  "rng": "PCG64",
+  "python": "3.14.0",
+  "numpy": "2.3.5",
+  "source_sha256": "4c1eb55d2e62a3e6c097bb55b9ea395d632470b88c2ab4daf1082182fb9d2ca1"
+}

@@ -1,0 +1,4 @@
+task,correct,total,accuracy
+common_angle_elapsed,11025,11025,1.0
+hidden_epoch_absolute,105,11025,0.009523809523809525
+hidden_epoch_interval,1157625,1157625,1.0
