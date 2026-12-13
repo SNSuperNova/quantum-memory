@@ -1,0 +1,5 @@
+source,task,sequences,width,compatible,unique,max_candidates,plain_bit_accuracy,plain_exact,replay_exact,replay_bit_zero_fallback
+toy,all128,1024,128,1024,1024,1,0.609375,0,1024,1.0
+toy,prefix16,1024,112,1024,1008,2,0.5,0,1016,0.9957972935267857
+independent,all128,8192,128,0,0,0,0.6362705230712891,0,0,0.4994831085205078
+independent,prefix16,8192,112,131,129,2,0.4993166242327009,0,0,0.49937220982142855

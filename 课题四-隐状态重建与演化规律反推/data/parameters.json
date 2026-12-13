@@ -1,0 +1,99 @@
+{
+  "python": "3.14.0",
+  "numpy": "2.3.5",
+  "seed": 20261213,
+  "rng": "PCG64([seed, experiment, ...])",
+  "phase": {
+    "shots": [
+      16,
+      64,
+      256,
+      1024
+    ],
+    "rounds_per_class": 200,
+    "threshold": 0.5
+  },
+  "evolution": {
+    "shots_per_axis_time": 256,
+    "times": 32,
+    "fit_first": 16,
+    "rounds_per_law": 200,
+    "omega": [
+      0.25,
+      0.65
+    ],
+    "alpha": [
+      -0.012,
+      0,
+      0.012
+    ]
+  },
+  "clock": {
+    "size": 1024,
+    "prefixes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      24,
+      32
+    ],
+    "holdout": 16
+  },
+  "chaos": {
+    "precision": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24
+    ],
+    "trials": 4096,
+    "horizon": 36,
+    "limit": 0.1,
+    "observations": 4
+  },
+  "oscillator": {
+    "hz": 1.25,
+    "phase": "pi/6",
+    "sampling_hz": [
+      4,
+      8,
+      16
+    ],
+    "train": 16,
+    "test": 16,
+    "probe_seconds": "j/128, j=1..31"
+  },
+  "history": {
+    "independent": 8192,
+    "bits": 128,
+    "state_bits": 80
+  },
+  "sha256": {
+    "课题四-隐状态重建与演化规律反推/common.py": "7e18e08f3d5b036d46501b17bfe502fed68b2ef45913322e903cfcbcf223969c",
+    "课题四-隐状态重建与演化规律反推/quantum.py": "1ab07d3bf95fad551bbe3f460b5021a639000a97935c4102cdd7ddad1528a6b0",
+    "课题四-隐状态重建与演化规律反推/classical.py": "4d78c0f5b340f3f37899077b0e2c9e1cd872b47229cf4a8abd35e11ce00550e4",
+    "课题四-隐状态重建与演化规律反推/history.py": "84b22862789a38e7e496b7221aa6178c38486bf59e88d77e5dc3b67c4353ecf0",
+    "课题一-相位记忆/data/accuracy.csv": "b09301bfbcfbdd81372992bcc86f7977632cef188b069692fc9b55aa31e7074b",
+    "课题二-时间寻址/data/origin.csv": "91d8c7ac28ae4cc229d7f1e040e212ae7a7207e9870711351741e11bdb7284d5",
+    "课题三-历史重建/memory.py": "71d452bbe559fca82d7efc5a4706006321fd96757401e7e563763926649085db"
+  }
+}
