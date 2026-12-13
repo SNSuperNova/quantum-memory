@@ -1,0 +1,45 @@
+{
+  "python": "3.14.0",
+  "numpy": "2.3.5",
+  "source_sha256": "3adb489902b6c83452f31dcbd02e8aba5fe431ef79d8fd687049067ff59deae6",
+  "rng": "PCG64",
+  "seeds": [
+    20261213,
+    20261214,
+    20261215,
+    20261216,
+    20261217
+  ],
+  "oscillators": 8,
+  "selected": 3,
+  "baseline_trials_per_seed": 20000,
+  "sweep_trials_per_seed": 4000,
+  "pause_cycles": 0.25,
+  "wait_cycles": [
+    0,
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512
+  ],
+  "frequency_sd_fraction": [
+    0.001,
+    0.005,
+    0.01
+  ],
+  "phase_sd_deg_sqrt_cycle": [
+    1,
+    3,
+    6
+  ],
+  "interval": "Wilson 95%, pointwise",
+  "chance": 0.017857142857142856,
+  "sweep": "Post-write only. Same trials and standardized noise across conditions and times."
+}
